@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "date": "2026-12-08",
   "notes": [
-    "Sửa lỗi: ảnh thu nhỏ của ảnh/video dọc trong danh sách hiện trọn khung, không còn bị cắt mất phần trên và dưới."
+    "Mới: mục ★ Yêu thích ở đầu thanh bên. Bấm ngôi sao trên ảnh thu nhỏ, trong danh sách hoặc màn xem trước để thêm/bỏ."
   ],
-  "url": "https://github.com/HeriSoft/KarenDrive/releases/download/v1.0.3/KarenDrive-1.0.3.zip",
-  "sha256": "303ed30f92f8207900e7df0baeb5f711517fe049d864f26182ad141de43e7d8d",
-  "size": 24378693,
-  "sig": "VjTPBmgH4ygFh014Orhi8jnE2gPOtQth1D9sVqVFFdj4NzUYeNE14d_w6-J8KVn3SxWeL_Pp0iioaa1RSZEUDw"
+  "url": "https://github.com/HeriSoft/KarenDrive/releases/download/v1.0.4/KarenDrive-1.0.4.zip",
+  "sha256": "1a4fa65f1ae78478c270157c4e03bc0f537f8c1295da754039b40db1a8e93d35",
+  "size": 24386498,
+  "sig": "cVeYcCH45xgbVMDtq4Yuy4a5SjdqxD1I_8FmfsSiZ7-UV_shFszx2KCvtZTNfM9gn76QQFlnnJmxgPrSSmLgCQ"
 }
